@@ -1,3 +1,4 @@
+
 #白月光
 DOMAIN-SUFFIX,bygcloud.com
 DOMAIN,bygcloud.com
@@ -12,3 +13,8 @@ DOMAIN-KEYWORD,mojie
 DOMAIN-SUFFIX,cloudfisher.one
 DOMAIN,cloudfisher.one
 DOMAIN-KEYWORD,cloudfisher
+
+#SSRDOG
+DOMAIN-SUFFIX,ssrdog.com
+DOMAIN,dog.ssrdog.com
+DOMAIN-KEYWORD,ssrdog
