@@ -342,7 +342,7 @@ proxy-groups: # 策略组
     interval: 300
     lazy: true
     include-all: true
-    filter: "美国|美利坚|US|USA"
+    filter: "美国|美利坚|US|USA|United States"
     hidden: false
 
   - name: 🇪🇺 欧洲
