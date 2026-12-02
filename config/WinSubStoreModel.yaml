@@ -488,12 +488,12 @@ rule-providers: # 远程规则集
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GitHub/GitHub.list
     interval: 86400
 
-  CFW:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/GitHuber-Aegon/Clash/refs/heads/main/ruleslist/CFW.list
-    interval: 86400
+  # CFW:
+  #   type: http
+  #   behavior: classical
+  #   format: text
+  #   url: https://raw.githubusercontent.com/GitHuber-Aegon/Clash/refs/heads/main/ruleslist/CFW.list
+  #   interval: 86400
 
   SocialApp:
     type: http
