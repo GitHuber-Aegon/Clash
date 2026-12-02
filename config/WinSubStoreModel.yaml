@@ -172,10 +172,10 @@ proxy-groups: # 策略组
       *B
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png
 
-  - name: 🐱 CFW
-    type: select
-    proxies:
-      *B
+#  - name: 🐱 CFW
+#    type: select
+#    proxies:
+#      *B
 
   - name: 💬 SocialApp
     type: select
@@ -648,7 +648,7 @@ rules: # 规则匹配
 # 跨境
   - RULE-SET,Spotify,Spotify
   - RULE-SET,GitHub,GitHub
-  - RULE-SET,CFW,🐱 CFW
+#  - RULE-SET,CFW,🐱 CFW
   - RULE-SET,SocialApp,💬 SocialApp  
   - RULE-SET,PotPlayer,🅿️ PotPlayer
   - RULE-SET,Apple,Apple
