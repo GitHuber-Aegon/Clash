@@ -25,6 +25,15 @@ DOMAIN-SUFFIX,googleapis.com
 DOMAIN-KEYWORD,alkalimakersuite
 DOMAIN-KEYWORD,makersuite
 
+# === Google 基础设施与沙盒依赖补充 ===
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,pki.goog
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,esm.sh
+
 # === Antigravity ===
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-KEYWORD,antigravity
