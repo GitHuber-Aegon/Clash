@@ -33,6 +33,8 @@ DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,esm.sh
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,lh3.googleusercontent.com
 
 # === Antigravity ===
 DOMAIN-SUFFIX,antigravity.google
