@@ -12,6 +12,19 @@ DOMAIN-SUFFIX,scf.usercontent.goog
 DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,firebaseapp.com
 
+# === Google AI Studio 沙盒容器与动态服务补充 ===
+DOMAIN-SUFFIX,run.app
+DOMAIN-SUFFIX,a.run.app
+DOMAIN-SUFFIX,cloudfunctions.net
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,developers.google.com
+DOMAIN-SUFFIX,cloud.google.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-KEYWORD,alkalimakersuite
+DOMAIN-KEYWORD,makersuite
+
 # === Antigravity ===
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-KEYWORD,antigravity
