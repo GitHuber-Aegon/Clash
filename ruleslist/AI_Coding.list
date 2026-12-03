@@ -2,6 +2,16 @@
 # AI Coding 规则列表
 # 包含 Antigravity, VS Code, Cursor 等 AI 编程相关服务
 
+# === Google AI Studio & Applets (Build / 沙盒预览) ===
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN-SUFFIX,clients6.google.com
+DOMAIN-SUFFIX,usercontent.goog
+DOMAIN-SUFFIX,scf.usercontent.goog
+DOMAIN-SUFFIX,web.app
+DOMAIN-SUFFIX,firebaseapp.com
+
 # === Antigravity ===
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-KEYWORD,antigravity
