@@ -12,7 +12,11 @@ log-level: info
 ipv6: true
 external-controller: 127.0.0.1:9090
 
-proxy-providers: {} # 留空，完全由外部覆写文件注入机场
+proxy-providers:
+  placeholder:
+    type: http
+    url: "http://127.0.0.1:9090/version"
+    interval: 86400
 
 dns:
   enable: true
