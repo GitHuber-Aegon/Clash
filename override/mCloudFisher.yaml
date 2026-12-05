@@ -5,7 +5,7 @@ category: proxy-providers
 icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png
 
 proxy-providers: # 远程代理集
-  provider01: # 集合名称
+  渔云: # 集合名称
     type: http
     url: "http://sub.store/download/CloudFisher"
     # 以下方法任选其一⚠️有Clash订阅优先使用方法二❗️
