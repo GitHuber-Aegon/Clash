@@ -15,7 +15,7 @@ external-controller: 127.0.0.1:9090
 proxy-providers:
   placeholder:
     type: http
-    url: "http://127.0.0.1:9090/version"
+    url: "https://raw.githubusercontent.com/GitHuber-Aegon/Clash/main/ruleslist/White.list"
     interval: 86400
 
 dns:
