@@ -149,6 +149,11 @@ proxy-groups: # 策略组
       - ⭕ 直连请求
       - 🚫 拒绝请求
 #    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
+
+  - name: AI_Coding
+    type: select
+    proxies: *USA
+    icon: https://raw.githubusercontent.com/GitHuber-Aegon/Clash/main/icon/vsCode.png
 # 境外
   - name: Google
     type: select
@@ -397,6 +402,13 @@ rule-providers: # 远程规则集
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Apple/Apple.list
     interval: 86400
 # 美区优先
+  AI_Coding:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/GitHuber-Aegon/Clash/main/ruleslist/AI_Coding.list
+    interval: 86400
+
   AI:
     type: http
     behavior: classical
@@ -531,7 +543,8 @@ rules: # 规则匹配
   - RULE-SET,Spotify,Spotify
   - RULE-SET,Apple,Apple
 # 美区优先
-  - RULE-SET,AI,🤖AI
+  - RULE-SET,AI,🤖 AI
+  - RULE-SET,AI_Coding,AI_Coding
 # 境外
   - RULE-SET,18+,🔞 十八禁
   - RULE-SET,Airport,✈️ Airport
