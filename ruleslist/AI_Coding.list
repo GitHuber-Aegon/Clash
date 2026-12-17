@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,googledrive.com
 DOMAIN-SUFFIX,developers.google.com
 DOMAIN-SUFFIX,cloud.google.com
 DOMAIN-SUFFIX,gstatic.com
+# 已覆盖 oauth2 / cloudcode-pa / daily-cloudcode-pa / aicode 等子域名
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-KEYWORD,alkalimakersuite
 DOMAIN-KEYWORD,makersuite
@@ -34,12 +35,19 @@ DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,esm.sh
 DOMAIN-SUFFIX,ggpht.com
-DOMAIN-SUFFIX,lh3.googleusercontent.com
+DOMAIN-SUFFIX,googleusercontent.com
+
+# === Google 账号与鉴权（同区锁定，避免跨区撕裂） ===
+DOMAIN-SUFFIX,accounts.google.com
+DOMAIN-SUFFIX,myaccount.google.com
+DOMAIN-SUFFIX,accounts.youtube.com
 
 # === Antigravity ===
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.dev
 DOMAIN-KEYWORD,antigravity
 PROCESS-NAME,Antigravity.exe
+PROCESS-NAME,language_server_windows_x64.exe
 
 # === VS Code / Visual Studio ===
 DOMAIN-SUFFIX,visualstudio.com

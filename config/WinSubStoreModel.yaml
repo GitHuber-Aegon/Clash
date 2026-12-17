@@ -54,6 +54,23 @@ dns:
   nameserver:
     - https://doh.pub/dns-query
     - https://dns.alidns.com/dns-query
+  fallback:
+    - https://1.1.1.1/dns-query
+    - https://dns.google/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+
+tun:
+  enable: true
+  stack: system
+  auto-route: true
+  auto-detect-interface: true
+  dns-hijack:
+    - any:53
+    - tcp://any:53
 
 proxies: # 代理节点
 
@@ -201,14 +218,15 @@ proxy-groups: # 策略组
   - name: 🤖 AI
     type: select
     proxies: &USA
-      - 🌎 美洲
+      - 🇺🇸 美国固定
       - 🇺🇸 美国
-      - 🇪🇺 欧洲
-      - 🌏 亚洲
       - 🇯🇵 日本
       - 🇸🇬 狮城
+      - 🇪🇺 欧洲
+      - 🌏 亚洲
       - 🇰🇷 韩国
       - 🇦🇺 澳洲
+      - 🌎 美洲
       - 🌍 非洲
       - 🇭🇰 香港
       - 🇹🇼 台湾
@@ -386,10 +404,17 @@ proxy-groups: # 策略组
     filter: "🇺🇸|美国|美利坚|US|USA|United States|加拿大|CA|Canada|阿根廷|秘鲁|哥伦比亚|危地马拉|厄瓜多尔|哥斯达黎加|墨西哥|智利|玻利维亚|乌拉圭|巴西"
     hidden: false
 
+  - name: 🇺🇸 美国固定
+    type: select
+    include-all: true
+    filter: "🇺🇸|美国|美利坚|US|USA|United States"
+    hidden: false
+
   - name: 🇺🇸 美国
     type: url-test
     url: "http://www.gstatic.com/generate_204"
-    interval: 300
+    interval: 600
+    tolerance: 100
     lazy: true
     include-all: true
     filter: "🇺🇸|美国|美利坚|US|USA|United States"
