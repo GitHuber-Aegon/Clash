@@ -400,7 +400,7 @@ rule-providers: # 远程规则集
     type: http
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Spotify/Spotify.list
+    url: https://raw.githubusercontent.com/GitHuber-Aegon/Clash/main/ruleslist/Spotify.list
     interval: 86400
 
   Apple:
