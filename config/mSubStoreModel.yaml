@@ -41,6 +41,7 @@ dns:
     - '*.battlenet.com'
     - '*.blzstatic.cn'
     - '*.battle.net'
+    - '+.ts.net'
   nameserver:
     - https://doh.pub/dns-query
     - https://dns.alidns.com/dns-query
@@ -194,6 +195,11 @@ proxy-groups: # 策略组
       *G
 
   - name: ✈️ Airport
+    type: select
+    proxies:
+      *G
+
+  - name: Tailscale
     type: select
     proxies:
       *G
@@ -424,6 +430,13 @@ rule-providers: # 远程规则集
     url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
     interval: 86400
 # 境外
+  Tailscale:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/GitHuber-Aegon/Clash/main/ruleslist/Tailscale.list
+    interval: 86400
+
   18+:
     type: http
     behavior: classical
@@ -545,6 +558,10 @@ rule-providers: # 远程规则集
 
 rules: # 规则匹配
   - RULE-SET,WhiteList,白名单
+  # Tailscale 内网与 MagicDNS 强制直连
+  - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+  - IP-CIDR6,fd7a:115c:a1e0::/48,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,ts.net,DIRECT
 # 跨境
   - RULE-SET,SocialApp,💬 SocialApp
   - RULE-SET,GitHub,GitHub
@@ -554,6 +571,7 @@ rules: # 规则匹配
   - RULE-SET,AI,🤖 AI
   - RULE-SET,AI_Coding,AI_Coding
 # 境外
+  - RULE-SET,Tailscale,Tailscale
   - RULE-SET,18+,🔞 十八禁
   - RULE-SET,Airport,✈️ Airport
   - RULE-SET,Telegram,Telegram

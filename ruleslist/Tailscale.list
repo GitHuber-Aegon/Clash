@@ -1,0 +1,18 @@
+# Tailscale 规则列表
+# 覆盖 Tailscale 控制面、登录鉴权、日志、DERP 中继及 Windows/移动端客户端进程
+# 注意：Tailnet 内网网段 (100.64.0.0/10, fd7a:115c:a1e0::/48) 与 MagicDNS (*.ts.net) 强制直连，不纳入本代理规则集
+
+# === DOMAIN-SUFFIX ===
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,tailscale.net
+
+# === IP-CIDR (Tailscale 官方控制面与基础设施网段) ===
+IP-CIDR,192.200.0.0/24,no-resolve
+IP-CIDR6,2606:b740::/32,no-resolve
+
+# === PROCESS-NAME (d:\Program Files\Tailscale & 移动端) ===
+PROCESS-NAME,tailscale.exe
+PROCESS-NAME,tailscaled.exe
+PROCESS-NAME,tailscale-ipn.exe
+PROCESS-NAME,com.tailscale.ipn
